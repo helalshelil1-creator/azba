@@ -3,7 +3,7 @@ import { cn } from './utils'
 
 /**
  * شعار EZBA | عِزبة الرسمي.
- * الأصل مرسوم من ملف الهوية الرسمي: `public/logo.webp` (رمز + EZBA + عِزبة)
+ * الأصل مرسوم من ملف الهوية الرسمي: `public/logo-ezba.webp` (رمز + EZBA + عِزبة)
  * و`public/icon.png` (الرمز وحده للأيقونة وال favicon).
  * الخلفية شفافة، لذا يظهر الذهب على أي خلفية.
  */
@@ -16,7 +16,7 @@ export interface LogoProps {
 }
 
 export function Logo({ className, size = 48, showText = true }: LogoProps) {
-  const src = showText ? '/logo.webp' : '/icon.png'
+  const src = showText ? '/logo-ezba.webp' : '/icon.png'
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img

@@ -4,7 +4,7 @@ export function PageLogo({ className = '' }: { className?: string }) {
   return (
     <div className={`flex justify-center ${className}`}>
       <img
-        src="/logo.webp"
+        src="/logo-ezba.webp"
         alt="EZBA | عِزبة"
         width={612}
         height={408}

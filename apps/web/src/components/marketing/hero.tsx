@@ -89,7 +89,7 @@ export function HeroSection() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/logo.webp"
+              src="/logo-ezba.webp"
               alt="EZBA | عِزبة"
               width={612}
               height={408}
