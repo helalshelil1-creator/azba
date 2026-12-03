@@ -397,7 +397,7 @@ export function ProjectDetailClient({ id }: { id: string }) {
                     <CheckCircle2 className="h-9 w-9 text-success" />
                   </div>
                   <h3 className="mt-4 text-xl font-extrabold text-primary">تم الاستثمار بنجاح</h3>
-                  <p className="mt-2 text-sm text-muted-foreground">شكرًا لثقتك في AZBA</p>
+                  <p className="mt-2 text-sm text-muted-foreground">شكرًا لثقتك في EZBA</p>
                   {contractNumber && (
                     <div className="mt-4 rounded-xl bg-ivory p-3 text-xs text-muted-foreground">
                       رقم العقد: <span className="font-bold text-primary" dir="ltr">{contractNumber}</span>

@@ -1,5 +1,5 @@
 /**
- * Netlify Function: AZBA API (Nest + Express) behind serverless-http.
+ * Netlify Function: EZBA API (Nest + Express) behind serverless-http.
  * Same AppModule/config as main.ts via apps/api/dist/vercel-entry (getApp).
  * Requests arrive as /api/* (netlify.toml rewrite), Nest keeps its /api prefix.
  */

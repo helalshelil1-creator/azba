@@ -7,7 +7,7 @@ import { randomBytes } from 'crypto'
  * End-to-end acceptance tests for the core investor journey and security.
  * Requires the PostgreSQL database to be running and seeded.
  */
-describe('AZBA API (e2e)', () => {
+describe('EZBA API (e2e)', () => {
   let app: INestApplication
   let baseUrl: string
 

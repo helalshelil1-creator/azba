@@ -1,7 +1,7 @@
 export declare const BRAND: {
-    readonly name: "AZBA";
-    readonly nameAr: "عزبة";
-    readonly fullName: "AZBA | عزبة";
+    readonly name: "EZBA";
+    readonly nameAr: "عِزبة";
+    readonly fullName: "EZBA | عِزبة";
     readonly taglineAr: "استثمر في الثروة الحقيقية.";
     readonly sloganAr: "من المزرعة إلى محفظتك الاستثمارية.";
     readonly visionAr: "منصة مصرية رائدة تربط الاستثمار المنظم بالثروة الحيوانية والإدارة الزراعية والتكنولوجيا المالية.";

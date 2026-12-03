@@ -29,7 +29,7 @@ async function main() {
         email,
         passwordHash,
         firstName: process.env.ADMIN_FIRST_NAME || 'Admin',
-        lastName: process.env.ADMIN_LAST_NAME || 'Azba',
+        lastName: process.env.ADMIN_LAST_NAME || 'Ezba',
         role: 'SUPER_ADMIN',
         status: 'ACTIVE',
         emailVerified: new Date(),

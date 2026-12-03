@@ -13,7 +13,7 @@ const MENU_ITEMS = [
   { href: '/invest', label: 'فرص الاستثمار', labelEn: 'Investment Opportunities' },
   { href: '/dashboard/portfolio', label: 'محفظتي', labelEn: 'My Portfolio' },
   { href: '/farms', label: 'المزارع', labelEn: 'Farms' },
-  { href: '/how-it-works', label: 'كيف تعمل عزبة؟', labelEn: 'How AZBA Works' },
+  { href: '/how-it-works', label: 'كيف تعمل عِزبة؟', labelEn: 'How EZBA Works' },
   { href: '/about', label: 'من نحن', labelEn: 'About Us' },
   { href: '/contact', label: 'تواصل معنا', labelEn: 'Contact Us' },
 ]

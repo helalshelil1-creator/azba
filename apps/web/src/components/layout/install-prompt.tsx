@@ -110,11 +110,11 @@ export function InstallPrompt() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/icon-192.png" alt="" width={48} height={48} className="h-12 w-12 shrink-0 rounded-xl" draggable={false} />
         <div className="min-w-0 flex-1 pl-5">
-          <p className="text-base font-bold leading-snug">أهلًا بك في عزبة</p>
+          <p className="text-base font-bold leading-snug">أهلًا بك في عِزبة</p>
           <p className="mt-1 text-sm leading-relaxed text-ivory/80">
-            {mode === 'native' && 'افتح عزبة مباشرة من شاشتك الرئيسية، مثل أي تطبيق.'}
-            {mode === 'ios' && 'لتثبيت عزبة على الآيفون:'}
-            {mode === 'manual' && 'لتثبيت عزبة على هاتفك:'}
+            {mode === 'native' && 'افتح عِزبة مباشرة من شاشتك الرئيسية، مثل أي تطبيق.'}
+            {mode === 'ios' && 'لتثبيت عِزبة على الآيفون:'}
+            {mode === 'manual' && 'لتثبيت عِزبة على هاتفك:'}
           </p>
           {mode === 'ios' && (
             <p className="mt-1 flex flex-wrap items-center gap-1 text-sm text-ivory/80">

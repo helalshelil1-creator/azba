@@ -1,5 +1,5 @@
 /**
- * AZBA | عزبة — Database Seed Script
+ * EZBA | عِزبة — Database Seed Script
  * Creates roles, permissions, chart of accounts, and demo data.
  * Run: npm run db:seed
  */
@@ -457,7 +457,7 @@ async function seedProjects(farmId: string, animalIds: string[], investorId: str
 }
 
 async function main() {
-  console.log('\n🚀 AZBA Database Seed\n')
+  console.log('\n🚀 EZBA Database Seed\n')
   try {
     await seedRolesAndPermissions()
     await seedChartOfAccounts()
@@ -468,7 +468,7 @@ async function main() {
     // System settings
     await prisma.systemSetting.upsert({
       where: { key: 'platform.name' },
-      create: { key: 'platform.name', value: 'AZBA | عزبة', category: 'GENERAL', isPublic: true },
+      create: { key: 'platform.name', value: 'EZBA | عِزبة', category: 'GENERAL', isPublic: true },
       update: {},
     })
     await prisma.systemSetting.upsert({

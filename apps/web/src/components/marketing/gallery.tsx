@@ -103,7 +103,7 @@ export function Gallery() {
   const { lang } = useLang()
   const title = tx(lang, 'من حياة المزرعة', 'From farm life')
   const subtitle = tx(lang, 'صور توضيحية للرعاية والتغذية والمتابعة البيطرية وتنظيم العنابر.', 'Illustrative photos of care, feeding, veterinary follow-up, and barn organization.')
-  const footnote = tx(lang, 'الصور للتوضيح فقط، ولا تعني أن المزارع أو الأشخاص الظاهرين فيها تابعون لعزبة.', 'Photos are illustrative only and do not imply that the farms or people shown belong to AZBA.')
+  const footnote = tx(lang, 'الصور للتوضيح فقط، ولا تعني أن المزارع أو الأشخاص الظاهرين فيها تابعون لعزبة.', 'Photos are illustrative only and do not imply that the farms or people shown belong to EZBA.')
   return (
     <section id="gallery" className="section-padding bg-white">
       <div className="container-page">

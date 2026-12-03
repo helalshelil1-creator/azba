@@ -2,8 +2,8 @@ import React from 'react'
 import { cn } from './utils'
 
 /**
- * شعار AZBA | عزبة الرسمي.
- * الأصل مرسوم من ملف الهوية الرسمي: `public/logo.webp` (رمز + AZBA + عزبة)
+ * شعار EZBA | عِزبة الرسمي.
+ * الأصل مرسوم من ملف الهوية الرسمي: `public/logo.webp` (رمز + EZBA + عِزبة)
  * و`public/icon.png` (الرمز وحده للأيقونة وال favicon).
  * الخلفية شفافة، لذا يظهر الذهب على أي خلفية.
  */
@@ -21,7 +21,7 @@ export function Logo({ className, size = 48, showText = true }: LogoProps) {
     // eslint-disable-next-line @next/next/no-img-element
     <img
       src={src}
-      alt="AZBA | عزبة"
+      alt="EZBA | عِزبة"
       width={size}
       height={size}
       style={{ height: size, width: 'auto' }}
@@ -62,7 +62,7 @@ export function AppIcon({ size = 64, className }: { size?: number; className?: s
     >
       <img
         src="/icon.png"
-        alt="AZBA"
+        alt="EZBA"
         width={size * 0.72}
         height={size * 0.72}
         style={{ width: size * 0.72, height: size * 0.72 }}

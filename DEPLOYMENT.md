@@ -1,4 +1,4 @@
-# النشر — AZBA | عزبة
+# النشر — EZBA | عِزبة
 
 المستودع: https://github.com/helalshelil1-creator/azba
 
@@ -37,7 +37,7 @@ npm run db:seed
    - `NEXT_PUBLIC_API_URL` = عنوان الخادم بالصيغة `https://<api-host>/api`
    - `NEXT_PUBLIC_SITE_URL` = `https://<your-domain>`
 4. أمر البناء: `npm run build` (يوجد `prebuild` يبني الحزم المحلية تلقائيًا).
-5. Deploy → ستحصل على رابط `https://azba.vercel.app` (أو أي اسم -project).
+5. Deploy → ستحصل على رابط `https://ezba.vercel.app` (أو أي اسم -project).
 
 ### ربط دومين مخصص
 Vercel → Project → Settings → Domains → أضف الدومين واتبع إعدادات DNS.

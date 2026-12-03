@@ -49,7 +49,7 @@ export function HowItWorks() {
       <div className="absolute inset-0 grid-pattern opacity-40" />
       <div className="container-page relative">
         <div className="mx-auto max-w-3xl text-center">
-          <span className="eyebrow">{tx(lang, 'كيف تعمل عزبة؟', 'How does AZBA work?')}</span>
+          <span className="eyebrow">{tx(lang, 'كيف تعمل عِزبة؟', 'How does EZBA work?')}</span>
           <h2 className="mt-5 text-3xl font-bold text-primary sm:text-4xl lg:text-5xl">
             {lang === 'ar' ? (
               <>رحلة استثمارك في <span className="text-gradient-gold">أربع خطوات</span></>

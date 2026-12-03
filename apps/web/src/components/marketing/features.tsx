@@ -66,7 +66,7 @@ export function Features() {
       <div className="absolute -top-40 left-1/2 h-96 w-[42rem] -translate-x-1/2 rounded-full bg-gold/10 blur-3xl" />
       <div className="container-page relative">
         <div className="mx-auto max-w-3xl text-center">
-          <span className="eyebrow border-gold/40 bg-gold/10 text-gold">{tx(lang, 'لماذا عزبة؟', 'Why AZBA?')}</span>
+          <span className="eyebrow border-gold/40 bg-gold/10 text-gold">{tx(lang, 'لماذا عِزبة؟', 'Why EZBA?')}</span>
           <h2 className="mt-5 text-3xl font-bold text-white sm:text-4xl lg:text-5xl">
             {lang === 'ar' ? (
               <>منصة صُممت على معايير <span className="text-gradient-gold">مؤسسية</span></>

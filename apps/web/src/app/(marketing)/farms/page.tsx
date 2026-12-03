@@ -46,7 +46,7 @@ export default function FarmsPage() {
         <div className="container-page relative">
           <PageLogo className="mb-6 mt-6" />
           <span className="badge border border-gold/40 bg-gold/15 text-gold">المزارع</span>
-          <h1 className="mt-3 text-3xl font-extrabold sm:text-4xl">مزارع عزبة</h1>
+          <h1 className="mt-3 text-3xl font-extrabold sm:text-4xl">مزارع عِزبة</h1>
           <p className="mt-3 max-w-2xl text-ivory/70">
             البنية التشغيلية التي تُدار بها مشاريع الاستثمار — مواقع ومساحات وعدد الحظائر والحيوانات بكل شفافية.
           </p>

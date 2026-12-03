@@ -9,7 +9,7 @@ function Logo({ className, size = 48, showText = true }) {
     const src = showText ? '/logo.webp' : '/icon.png';
     return (
     // eslint-disable-next-line @next/next/no-img-element
-    (0, jsx_runtime_1.jsx)("img", { src: src, alt: "AZBA | \u0639\u0632\u0628\u0629", width: size, height: size, style: { height: size, width: 'auto' }, className: (0, utils_1.cn)('inline-block select-none', className), draggable: false }));
+    (0, jsx_runtime_1.jsx)("img", { src: src, alt: "EZBA | \u0639\u0632\u0628\u0629", width: size, height: size, style: { height: size, width: 'auto' }, className: (0, utils_1.cn)('inline-block select-none', className), draggable: false }));
 }
 function LogoIcon({ size = 40, className }) {
     return (
@@ -25,6 +25,6 @@ function AppIcon({ size = 64, className }) {
             height: size,
             background: 'linear-gradient(160deg, #0A0A0A 0%, #000000 100%)',
             padding: size * 0.14,
-        }, children: (0, jsx_runtime_1.jsx)("img", { src: "/icon.png", alt: "AZBA", width: size * 0.72, height: size * 0.72, style: { width: size * 0.72, height: size * 0.72 }, className: "block", draggable: false }) }));
+        }, children: (0, jsx_runtime_1.jsx)("img", { src: "/icon.png", alt: "EZBA", width: size * 0.72, height: size * 0.72, style: { width: size * 0.72, height: size * 0.72 }, className: "block", draggable: false }) }));
 }
 exports.default = Logo;

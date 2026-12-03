@@ -1,4 +1,4 @@
-// AZBA | عزبة — Prisma Schema
+// EZBA | عِزبة — Prisma Schema
 // Livestock investment & farm management platform
 
 generator client {

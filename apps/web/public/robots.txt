@@ -3,4 +3,4 @@ Allow: /
 Disallow: /dashboard
 Disallow: /api
 
-Sitemap: https://azba.vercel.app/sitemap.xml
+Sitemap: https://ezba.vercel.app/sitemap.xml

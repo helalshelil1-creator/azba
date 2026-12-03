@@ -1,4 +1,4 @@
-# Railway — AZBA API
+# Railway — EZBA API
 # ملاحظة: حدد "Root directory" = apps/api في لوحة Railway.
 [build]
 builder = "nixpacks"

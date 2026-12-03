@@ -1,13 +1,13 @@
 "use strict";
 // ============================================
-// AZBA | عزبة — Brand Identity Constants
+// EZBA | عِزبة — Brand Identity Constants
 // ============================================
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.LOGO_COLORS = exports.FONTS = exports.COLOR_TOKENS = exports.COLORS = exports.BRAND = void 0;
 exports.BRAND = {
-    name: 'AZBA',
-    nameAr: 'عزبة',
-    fullName: 'AZBA | عزبة',
+    name: 'EZBA',
+    nameAr: 'عِزبة',
+    fullName: 'EZBA | عِزبة',
     taglineAr: 'استثمر في الثروة الحقيقية.',
     sloganAr: 'من المزرعة إلى محفظتك الاستثمارية.',
     visionAr: 'منصة مصرية رائدة تربط الاستثمار المنظم بالثروة الحيوانية والإدارة الزراعية والتكنولوجيا المالية.',

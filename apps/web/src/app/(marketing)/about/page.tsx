@@ -6,7 +6,7 @@ import { Reveal } from '@/components/marketing/reveal'
 import { Info, Target, Eye, Users, ShieldCheck } from 'lucide-react'
 import { PageLogo } from '@/components/layout/page-logo'
 
-export const metadata = { alternates: { canonical: '/about' }, title: 'عن عزبة', description: 'تعرف على رؤية ورسالة منصة عزبة في الاستثمار الزراعي' }
+export const metadata = { alternates: { canonical: '/about' }, title: 'عن عِزبة', description: 'تعرف على رؤية ورسالة منصة عِزبة في الاستثمار الزراعي' }
 
 export default function Page() {
   return (
@@ -20,8 +20,8 @@ export default function Page() {
             <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-gold/30 bg-gold/10 px-4 py-1.5 text-xs font-semibold text-gold">
               <Info className="h-3.5 w-3.5" />استثمر في الثروة الحقيقية
             </div>
-            <h1 className="text-3xl font-extrabold sm:text-4xl">عن عزبة</h1>
-            <p className="mt-3 max-w-2xl text-ivory/70">عزبة منصة مصرية رائدة تربط الاستثمار المنظم بالثروة الحيوانية والإدارة الزراعية والتكنولوجيا المالية.</p>
+            <h1 className="text-3xl font-extrabold sm:text-4xl">عن عِزبة</h1>
+            <p className="mt-3 max-w-2xl text-ivory/70">عِزبة منصة مصرية رائدة تربط الاستثمار المنظم بالثروة الحيوانية والإدارة الزراعية والتكنولوجيا المالية.</p>
           </Reveal>
         </div>
       </section>

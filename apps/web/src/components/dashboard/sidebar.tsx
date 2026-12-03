@@ -69,7 +69,7 @@ export function DashboardSidebar({ open, onClose }: { open: boolean; onClose: ()
       >
         {/* Logo */}
         <div className="flex items-center justify-between border-b border-border/60 px-5 py-5">
-          <Link href="/" aria-label="AZBA">
+          <Link href="/" aria-label="EZBA">
             <Logo size={38} />
           </Link>
           <button

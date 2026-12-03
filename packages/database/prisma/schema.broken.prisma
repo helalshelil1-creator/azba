@@ -1,4 +1,4 @@
-// AZBA | عزبة - Database Schema
+// EZBA | عِزبة - Database Schema
 // PostgreSQL + Prisma ORM
 // All models for: Users, Investments, Farms, Animals, Veterinary, Financial, Operations
 

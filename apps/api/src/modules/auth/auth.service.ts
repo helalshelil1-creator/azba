@@ -215,7 +215,7 @@ export class AuthService {
     const link = `${base}/reset-password?token=${user.id}.${secret}`
     const sent = await this.mailer.send(
       user.email,
-      'استعادة كلمة المرور - عزبة',
+      'استعادة كلمة المرور - عِزبة',
       `لإعادة تعيين كلمة المرور افتح الرابط التالي (صالح لمدة ساعة):\n${link}\n\nإذا لم تطلب ذلك تجاهل هذه الرسالة.`,
     )
     this.logger.log(`Password reset requested for ${user.id} (email ${sent ? 'sent' : 'not sent'})`)

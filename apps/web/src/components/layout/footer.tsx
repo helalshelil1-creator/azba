@@ -106,7 +106,7 @@ export function Footer() {
             </span>
           </div>
           <div className="flex items-center gap-4">
-            <span>© {new Date().getFullYear()} AZBA | عزبة — {tx(lang, 'جميع الحقوق محفوظة', 'All rights reserved')}</span>
+            <span>© {new Date().getFullYear()} EZBA | عِزبة — {tx(lang, 'جميع الحقوق محفوظة', 'All rights reserved')}</span>
             <button
               onClick={scrollTop}
               aria-label="Back to top"

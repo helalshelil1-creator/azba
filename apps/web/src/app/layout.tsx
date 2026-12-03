@@ -15,10 +15,10 @@ import {
 } from 'next/font/google'
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://azba.vercel.app'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://ezba.vercel.app'),
   title: {
-    default: 'عزبة | AZBA: عرض منصة الاستثمار في الثروة الحيوانية',
-    template: '%s | AZBA | عزبة',
+    default: 'عِزبة | EZBA: عرض منصة الاستثمار في الثروة الحيوانية',
+    template: '%s | EZBA | عِزبة',
   },
   description:
     'منصة متكاملة تتيح لك متابعة فرص الاستثمار في الثروة الحيوانية، ومراقبة مشروعاتك، والاطلاع على تفاصيل التشغيل والتكاليف والنتائج بكل شفافية.',
@@ -29,24 +29,24 @@ export const metadata: Metadata = {
     'مشاريع زراعية استثمارية',
     'livestock investment',
     'Egypt agriculture investment',
-    'AZBA',
-    'عزبة',
+    'EZBA',
+    'عِزبة',
   ],
-  authors: [{ name: 'AZBA' }],
-  creator: 'AZBA',
+  authors: [{ name: 'EZBA' }],
+  creator: 'EZBA',
   formatDetection: { telephone: false },
   openGraph: {
     type: 'website',
     locale: 'ar_EG',
     alternateLocale: ['en_US'],
-    siteName: 'AZBA | عزبة',
-    title: 'عزبة | AZBA: عرض منصة الاستثمار في الثروة الحيوانية',
+    siteName: 'EZBA | عِزبة',
+    title: 'عِزبة | EZBA: عرض منصة الاستثمار في الثروة الحيوانية',
     description:
       'من المزرعة إلى محفظتك الاستثمارية. منصة متكاملة للاستثمار في الثروة الحيوانية بشفافية كاملة.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AZBA | عزبة',
+    title: 'EZBA | عِزبة',
     description: 'استثمر في الثروة الحقيقية — من المزرعة إلى محفظتك الاستثمارية.',
   },
   icons: {

@@ -43,7 +43,7 @@ async function bootstrap() {
   // Swagger
   if (process.env.NODE_ENV !== 'production') {
     const config = new DocumentBuilder()
-      .setTitle('AZBA | عزبة API')
+      .setTitle('EZBA | عِزبة API')
       .setDescription('منصة الاستثمار والإدارة في الثروة الحيوانية')
       .setVersion('1.0')
       .addBearerAuth()
@@ -61,13 +61,13 @@ async function bootstrap() {
     const document = SwaggerModule.createDocument(app, config)
     SwaggerModule.setup('docs', app, document, {
       swaggerOptions: { persistAuthorization: true },
-      customSiteTitle: 'AZBA API Docs',
+      customSiteTitle: 'EZBA API Docs',
     })
   }
 
   const port = parseInt(process.env.PORT || '4000', 10)
   await app.listen(port, '0.0.0.0')
-  Logger.log(`🚀 AZBA API running on http://localhost:${port}/${globalPrefix}`, 'Bootstrap')
+  Logger.log(`🚀 EZBA API running on http://localhost:${port}/${globalPrefix}`, 'Bootstrap')
   Logger.log(`📚 Swagger docs at http://localhost:${port}/docs`, 'Bootstrap')
 }
 

@@ -5,7 +5,7 @@ import { Reveal } from '@/components/marketing/reveal'
 import { Sparkles, UserPlus, Search, Wallet, TrendingUp } from 'lucide-react'
 import { PageLogo } from '@/components/layout/page-logo'
 
-export const metadata = { alternates: { canonical: '/how-it-works' }, title: 'كيف تعمل المنصة', description: 'خطوات الاستثمار في الثروة الحيوانية عبر منصة عزبة' }
+export const metadata = { alternates: { canonical: '/how-it-works' }, title: 'كيف تعمل المنصة', description: 'خطوات الاستثمار في الثروة الحيوانية عبر منصة عِزبة' }
 
 export default function Page() {
   return (

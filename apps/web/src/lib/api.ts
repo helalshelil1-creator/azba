@@ -1,4 +1,4 @@
-// AZBA API client
+// EZBA API client
 const TOKEN_KEY = 'azba_access_token'
 function readStoredToken(): string | null {
   if (typeof window === 'undefined') return null

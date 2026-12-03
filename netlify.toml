@@ -1,4 +1,4 @@
-# AZBA on Netlify (Free): web (Next.js) + API (Nest as a function) on one site,
+# EZBA on Netlify (Free): web (Next.js) + API (Nest as a function) on one site,
 # so the browser calls same-origin /api and the httpOnly refresh cookie works.
 [build]
   command = "npm run build --workspace=apps/api && npm run build --workspace=apps/web"

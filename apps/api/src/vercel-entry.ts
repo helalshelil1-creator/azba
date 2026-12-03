@@ -1,5 +1,5 @@
 /**
- * دخول Vercel Serverless لواجهة AZBA API.
+ * دخول Vercel Serverless لواجهة EZBA API.
  * نفس AppModule المستخدم محليًا، لكن عبر Express adapter حتى يعمل داخل
  * دالة Serverless (lambda) بدل سيرفر دائم.
  *

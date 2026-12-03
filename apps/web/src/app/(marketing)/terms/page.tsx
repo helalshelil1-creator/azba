@@ -5,7 +5,7 @@ import { Reveal } from '@/components/marketing/reveal'
 import { FileText, ShieldCheck, AlertTriangle } from 'lucide-react'
 import { PageLogo } from '@/components/layout/page-logo'
 
-export const metadata = { alternates: { canonical: '/terms' }, title: 'الشروط والأحكام', description: 'الشروط والأحكام الحاكمة لاستخدام منصة عزبة' }
+export const metadata = { alternates: { canonical: '/terms' }, title: 'الشروط والأحكام', description: 'الشروط والأحكام الحاكمة لاستخدام منصة عِزبة' }
 
 export default function Page() {
   return (
@@ -20,7 +20,7 @@ export default function Page() {
               <FileText className="h-3.5 w-3.5" />وثيقة قانونية
             </div>
             <h1 className="text-3xl font-extrabold sm:text-4xl">الشروط والأحكام</h1>
-            <p className="mt-3 max-w-2xl text-ivory/70">باستخدامك منصة عزبة فأنت توافق على هذه الشروط. يُرجى قراءتها بعناية.</p>
+            <p className="mt-3 max-w-2xl text-ivory/70">باستخدامك منصة عِزبة فأنت توافق على هذه الشروط. يُرجى قراءتها بعناية.</p>
           </Reveal>
         </div>
       </section>

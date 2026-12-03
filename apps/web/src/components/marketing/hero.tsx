@@ -90,7 +90,7 @@ export function HeroSection() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/logo.webp"
-              alt="AZBA | عزبة"
+              alt="EZBA | عِزبة"
               width={612}
               height={408}
               draggable={false}
@@ -149,7 +149,7 @@ export function HeroSection() {
               className="group inline-flex items-center gap-2 rounded-full border-2 border-white/25 px-8 py-4 text-base font-semibold text-white backdrop-blur-sm transition-all duration-300 hover:border-gold hover:text-gold"
             >
               <Play className="h-5 w-5" />
-              {tx(lang, 'كيف تعمل عزبة؟', 'How does AZBA work?')}
+              {tx(lang, 'كيف تعمل عِزبة؟', 'How does EZBA work?')}
             </Link>
           </motion.div>
 
