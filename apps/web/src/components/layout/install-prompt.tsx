@@ -74,6 +74,13 @@ export function InstallPrompt() {
     }
   }, [])
 
+  // يختفي تلقائياً بعد ثوانٍ حتى لا يغطي أزرار الصفحة (من غير تسجيل «تم الإغلاق»)
+  useEffect(() => {
+    if (mode === 'none') return
+    const t = setTimeout(() => setMode('none'), 8000)
+    return () => clearTimeout(t)
+  }, [mode])
+
   if (mode === 'none') return null
 
   const dismiss = () => {

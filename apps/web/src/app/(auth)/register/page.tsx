@@ -23,6 +23,7 @@ export default function RegisterPage() {
     confirm: '',
   })
   const [showPassword, setShowPassword] = useState(false)
+  const [showConfirm, setShowConfirm] = useState(false)
   const [accept, setAccept] = useState(false)
   const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({})
 
@@ -188,13 +189,24 @@ export default function RegisterPage() {
                   </div>
                   <div>
                     <label className="mb-1.5 block text-xs font-medium text-ivory/80">تأكيد كلمة المرور</label>
-                    <input
-                      type="password"
-                      dir="ltr"
-                      value={form.confirm}
-                      onChange={set('confirm')}
-                      className={cn('input-dark w-full text-right', fieldErrors.confirm && 'border-red-500/60')}
-                    />
+                    <div className="relative">
+                      <Lock className="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ivory/40" />
+                      <input
+                        type={showConfirm ? 'text' : 'password'}
+                        dir="ltr"
+                        value={form.confirm}
+                        onChange={set('confirm')}
+                        className={cn('input-dark w-full pr-10 pl-10 text-right', fieldErrors.confirm && 'border-red-500/60')}
+                      />
+                      <button
+                        type="button"
+                        onClick={() => setShowConfirm((s) => !s)}
+                        className="absolute left-3 top-1/2 -translate-y-1/2 text-ivory/40 hover:text-ivory"
+                        aria-label="إظهار"
+                      >
+                        {showConfirm ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+                      </button>
+                    </div>
                   </div>
                 </div>
                 {(fieldErrors.password || fieldErrors.confirm) && (
