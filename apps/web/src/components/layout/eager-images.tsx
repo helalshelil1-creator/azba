@@ -16,7 +16,7 @@ export function EagerImages() {
           }
         })
       },
-      { rootMargin: '2500px 0px' }
+      { rootMargin: '700px 0px' }
     )
     const scan = () => {
       document.querySelectorAll<HTMLImageElement>('img[loading="lazy"]').forEach((img) => io.observe(img))

@@ -91,12 +91,15 @@ export function HeroSection() {
             />
             {/* eslint-disable-next-line @next/next/no-img-element */}
             {/* eslint-disable-next-line @next/next/no-img-element */}
+            <link rel="preload" as="image" href="/logo-ezba.webp" fetchPriority="high" />
             <img
               src="/logo-ezba.webp"
               alt="EZBA | عِزبة"
               width={612}
               height={408}
               draggable={false}
+              fetchPriority="high"
+              decoding="async"
               className="relative mx-auto h-36 w-auto drop-shadow-[0_12px_28px_rgba(0,0,0,0.7)] sm:h-52 lg:h-60"
             />
           </motion.div>
