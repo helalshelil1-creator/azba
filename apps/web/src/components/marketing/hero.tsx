@@ -182,7 +182,7 @@ export function HeroSection() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1.6 }}
-        className="absolute bottom-6 left-1/2 z-20 hidden -translate-x-1/2 sm:block"
+        className="absolute bottom-6 left-1/2 z-20 hidden -translate-x-1/2 [@media(min-width:640px)_and_(min-height:900px)]:block"
       >
         <div className="flex flex-col items-center gap-2 text-ivory/40">
           <span className="text-[10px] font-medium uppercase tracking-widest">{tx(lang, 'اسحب للأسفل', 'Scroll down')}</span>

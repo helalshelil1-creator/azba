@@ -116,7 +116,13 @@ export function Navbar() {
                 {lang === 'ar' ? 'تسجيل الدخول' : 'Sign in'}
               </Link>
 
-              <Link href="/register" className="btn-outline hidden xl:inline-flex">
+              <Link
+                href="/register"
+                className={cn(
+                  'btn-outline hidden xl:inline-flex',
+                  isTransparent && 'border-white/40 text-ivory hover:border-gold hover:text-gold'
+                )}
+              >
                 <UserPlus className="h-4 w-4" />
                 {lang === 'ar' ? 'إنشاء حساب' : 'Create account'}
               </Link>
