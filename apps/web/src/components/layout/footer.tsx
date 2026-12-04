@@ -116,6 +116,21 @@ export function Footer() {
             </button>
           </div>
         </div>
+        <nav
+          aria-label={tx(lang, 'مواقع هلال شليل', 'Helal Shelil sites')}
+          className="mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-white/10 pt-4 text-xs text-ivory/60"
+        >
+          {[
+            { href: 'https://hiilal.vercel.app/', label: tx(lang, 'منصة هلال الهندسية', 'Hiilal engineering platform') },
+            { href: 'https://alnaqeeb-group.vercel.app/', label: tx(lang, 'النقيب جروب', 'Al Naqeeb Group') },
+            { href: 'https://application-helal.vercel.app/', label: tx(lang, 'تطبيق هلال', 'Hilal Application') },
+            { href: 'https://kanteen2026.vercel.app/', label: tx(lang, 'كانتِين', 'Kanteen') },
+          ].map((l) => (
+            <a key={l.href} href={l.href} target="_blank" rel="noopener" className="transition-colors hover:text-gold">
+              {l.label}
+            </a>
+          ))}
+        </nav>
       </div>
     </footer>
   )
