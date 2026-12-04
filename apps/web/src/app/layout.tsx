@@ -6,6 +6,7 @@ import { LanguageProvider } from '@/lib/lang-store'
 import { MarketingBottomNav } from '@/components/layout/marketing-bottom-nav'
 import { DemoBanner } from '@/components/layout/demo-banner'
 import { InstallPrompt } from '@/components/layout/install-prompt'
+import { EagerImages } from '@/components/layout/eager-images'
 import { Toaster } from 'sonner'
 import {
   Tajawal,
@@ -120,6 +121,7 @@ export default function RootLayout({
         <AuthProvider>
           <LanguageProvider>
             {children}
+            <EagerImages />
             <MarketingBottomNav />
             <DemoBanner />
             <InstallPrompt />
