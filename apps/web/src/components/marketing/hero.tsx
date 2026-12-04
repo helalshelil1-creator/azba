@@ -53,14 +53,17 @@ export function HeroSection() {
               i === index ? 'opacity-100' : 'opacity-0'
             )}
           >
-            <Image
-              src={img.src}
-              alt={img.alt}
-              fill
-              sizes="100vw"
-              priority={i === 0}
-              className={cn('object-cover', img.pos ?? 'object-center')}
-            />
+            {i <= index + 1 && (
+              <Image
+                src={img.src}
+                alt={img.alt}
+                fill
+                sizes="100vw"
+                quality={62}
+                priority={i === 0}
+                className={cn('object-cover', img.pos ?? 'object-center')}
+              />
+            )}
           </div>
         ))}
       </div>
